@@ -62,6 +62,23 @@ async function loadData(show=false){
       loaded[key]=items;ok++;
     }catch(err){errors.push(file+": "+err.message);console.warn("AOV data load:",url,err)}
   }));
+  // Add official Garena portrait URLs to the local hero records.
+  // The public dataset mirrors the portrait URLs from Garena's hero pages.
+  try {
+    const portraitResponse = await fetch("https://cdn.jsdelivr.net/gh/MLuc24/lien-quan-data@main/data/heroes.json", {cache:"no-cache"});
+    if (!portraitResponse.ok) throw new Error("HTTP " + portraitResponse.status);
+    const portraitData = await portraitResponse.json();
+    const normalizeHeroName = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase().replace(/[^a-z0-9]/g, "");
+    const portraits = new Map(portraitData.map(hero => [normalizeHeroName(hero.name), hero.portrait || hero.skins?.[0]?.thumb || ""]));
+    let matched = 0;
+    loaded.heroes.forEach(hero => {
+      const portrait = portraits.get(normalizeHeroName(nm(hero)));
+      if (portrait) { hero.image = portrait; matched++; }
+    });
+    console.info(`AOV portraits: ${matched}/${loaded.heroes.length} matched`);
+  } catch (err) {
+    console.warn("Không tải được dữ liệu ảnh chân dung tướng; dùng ảnh có sẵn trong heroes.json.", err);
+  }
   S.data=loaded;
   WHEELS.find(w=>w.id==="hero").items=loaded.heroes.map(nm);
   WHEELS.find(w=>w.id==="item").items=loaded.items.map(nm);
@@ -75,16 +92,20 @@ async function loadData(show=false){
   $("#statusDot").style.background=ok?"#5bd6a0":"#e9b75a";
   $("#dataPill").textContent=ok===5?"SYNCED":"PARTIAL";
   renderTabs();drawWheel();renderLibrary();
-  if(show)toast(ok===8?"Đã tải lại đủ dữ liệu.":errors.join(" | "));
+  if(show)toast(ok===5?"Đã tải lại đủ dữ liệu.":errors.join(" | "));
 }
 function activeItems(){
   const w=WHEELS[S.current];
+  if(w.id==="class" && $("#smartMode")?.checked && S.out.lane){
+    const available=new Set(S.data.heroes.filter(h=>lanes(h).includes(S.out.lane)).flatMap(classes));
+    return w.items.filter(c=>available.has(c));
+  }
   if(w.id!=="hero")return w.items;
   let pool=S.data.heroes.slice();
   const cls=S.out.class,lane=S.out.lane;
   if($("#smartMode")?.checked){
     if(cls)pool=pool.filter(h=>classes(h).includes(cls));
-    if(lane){const lanePool=pool.filter(h=>lanes(h).includes(lane));if(lanePool.length)pool=lanePool;}
+    if(lane)pool=pool.filter(h=>lanes(h).includes(lane));
   }
   return pool.map(nm);
 }
@@ -133,7 +154,6 @@ function spin(index){
 function findHero(name){return S.data.heroes.find(h=>nm(h)===name)}
 function chooseFilteredHero(lane,cls,used){
   let pool=S.data.heroes.filter(h=>classes(h).includes(cls)&&lanes(h).includes(lane));
-  if(!$("#smartMode").checked)pool=S.data.heroes.filter(h=>classes(h).includes(cls));
   if($("#noRepeat").checked)pool=pool.filter(h=>!used.has(nm(h)));
   return pool.length?pick(pool):null;
 }
@@ -173,7 +193,7 @@ function renderLibrary(){
   const type=$("#libraryType").value,term=$("#search").value.toLowerCase(),items=S.data[type]||[];
   const filtered=items.filter(x=>nm(x).toLowerCase().includes(term));
   $("#libraryCount").textContent=`Hiển thị ${filtered.length} / ${items.length} mục`;
-  $("#libraryGrid").innerHTML=filtered.slice(0,120).map(x=>{const image=img(x),sub=classes(x).join(" · ")||x.category||x.type||"";return `<article class="library-card"><a href="${safe(x.official_url||"https://lienquan.garena.vn/hoc-vien/")}" target="_blank" rel="noreferrer">${image?`<img loading="lazy" src="${safe(image)}" alt="">`:`<div class="placeholder-art">AOV</div>`}</a><div><b>${safe(nm(x))}</b><small>${safe(sub)}</small></div></article>`}).join("")||'<div class="empty">Không tìm thấy dữ liệu.</div>';
+  $("#libraryGrid").innerHTML=filtered.slice(0,120).map(x=>{const image=img(x),sub=classes(x).join(" · ")||x.category||x.type||"";return `<article class="library-card"><a href="${safe(x.official_url||"https://lienquan.garena.vn/hoc-vien/")}" target="_blank" rel="noreferrer">${image?`<img loading="lazy" src="${safe(image)}" alt="${safe(nm(x))}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder-art',textContent:'AOV'}))">`:`<div class="placeholder-art">AOV</div>`}</a><div><b>${safe(nm(x))}</b><small>${safe(sub)}</small></div></article>`}).join("")||'<div class="empty">Không tìm thấy dữ liệu.</div>';
 }
 function reset(){S.out={};S.results=[];drawWheel();$("#matchResults").innerHTML='<div class="empty">Đã xóa kết quả hiện tại.</div>';toast("Đã xóa kết quả.")}
 function init(){

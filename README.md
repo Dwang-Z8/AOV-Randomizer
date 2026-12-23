@@ -60,3 +60,10 @@ Unofficial fan project; not affiliated with Garena or TiMi Studio Group.
 - Đã bỏ vòng quay và thư viện Ngọc, Phù hiệu, Chế độ đấu.
 - Giữ Tướng, Trang bị, Phép bổ trợ, thử thách thường và thử thách theo mùa.
 - Bảng kết quả chuyển sang 2 cột trên desktop, thẻ lớn hơn, ảnh tướng 76px; trên mobile xếp 1 cột.
+
+
+### v1.4.1 – Ảnh chân dung tướng
+- Bổ sung tự động ghép ảnh chân dung mặc định cho danh sách tướng từ dữ liệu công khai có URL ảnh gốc trên máy chủ Garena.
+- Ưu tiên ảnh mặc định, không lấy ảnh trang phục; ảnh hiển thị trong thư viện tướng và kết quả random.
+- Nếu nguồn ảnh ngoài không tải được hoặc không tìm thấy tướng tương ứng, giao diện hiển thị ô AOV dự phòng.
+- Nguồn dữ liệu ảnh: https://github.com/MLuc24/lien-quan-data (dự án cộng đồng, không liên kết với Garena); ảnh được tải từ lienquan.garena.vn.
