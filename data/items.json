@@ -1,34 +1,786 @@
 [
   {
-    "name": "Thánh kiếm",
-    "category": "Công vật lý"
+    "id": "item-001",
+    "name": "Chùy băng sương",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
   },
   {
-    "name": "Kiếm Muramasa",
-    "category": "Xuyên giáp"
+    "id": "item-002",
+    "name": "Huyết ảnh đao",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
   },
   {
-    "name": "Nanh Fenrir",
-    "category": "Công vật lý"
+    "id": "item-003",
+    "name": "Thệ ước Carano",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
   },
   {
-    "name": "Giáp hộ mệnh",
-    "category": "Phòng thủ"
+    "id": "item-004",
+    "name": "Ma pháp trường bào",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
   },
   {
-    "name": "Khiên thất truyền",
-    "category": "Phòng thủ"
+    "id": "item-005",
+    "name": "Cầu chiêm tinh",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
   },
   {
+    "id": "item-006",
+    "name": "Diệt thần cung",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-007",
+    "name": "Huyết cung",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-008",
+    "name": "Liệt hoả thần tốc",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-009",
+    "name": "Liệt hoả mở trói",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-010",
+    "name": "Liệt hoả hồi huyết",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-011",
+    "name": "Liệt hoả ma nhãn",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-012",
+    "name": "Liệt hoả thần khiên",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-013",
+    "name": "Đại địa hồi huyết",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-014",
+    "name": "Đại địa ma nhãn",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-015",
+    "name": "Đại địa thần khiên",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-016",
+    "name": "Đại địa Mở trói",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-017",
+    "name": "Đại địa thần tốc",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-018",
+    "name": "Hoả hệ bảo thạch",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-019",
+    "name": "Thổ hệ bảo thạch",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-020",
+    "name": "Nguyên tố bảo thạch",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-021",
+    "name": "Giày Hermes",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-022",
+    "name": "Giày du mục",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-023",
+    "name": "Giày phù thủy",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-024",
+    "name": "Giày thuật sĩ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-025",
     "name": "Giày kiên cường",
-    "category": "Giày"
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
   },
   {
+    "id": "item-026",
+    "name": "Giày hộ vệ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-027",
+    "name": "Giày thép",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-028",
+    "name": "Nham thuẫn",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-029",
+    "name": "Phù chú trường sinh",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-030",
+    "name": "Áo choàng băng giá",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-031",
+    "name": "Giáp hộ mệnh",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-032",
+    "name": "Huân chương Troy",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-033",
+    "name": "Giáp Gaia",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-034",
+    "name": "Khiên huyền thoại",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-035",
+    "name": "Khiên thất truyền",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-036",
+    "name": "Áo choàng thần Ra",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-037",
+    "name": "Giáp cuồng nộ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-038",
+    "name": "Hercule thịnh nộ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-039",
+    "name": "Giáp thống khổ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-040",
+    "name": "Giáp hiệp sĩ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-041",
+    "name": "Găng bạch kim",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-042",
+    "name": "Đai kháng phép",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-043",
+    "name": "Tim Incubus",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-044",
+    "name": "Giáp chân",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-045",
+    "name": "Dây chuyền hồng ngọc",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-046",
+    "name": "Bùa sức mạnh",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-047",
+    "name": "Găng giác đấu",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-048",
+    "name": "Giáp nhẹ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-049",
+    "name": "Nhẫn hồng ngọc",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-050",
+    "name": "Xuyên tâm lệnh",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-051",
+    "name": "Băng nhẫn Skadi",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-052",
+    "name": "Quả cầu băng sương",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-053",
+    "name": "Mặt nạ Berith",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-054",
+    "name": "Trượng băng",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-055",
+    "name": "Thập Tự Kiếm",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-056",
+    "name": "Quyền trượng Rhea",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-057",
+    "name": "Ngọc đại pháp sư",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-058",
+    "name": "Vương miện Hecate",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-059",
     "name": "Trượng bùng nổ",
-    "category": "Công phép"
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
   },
   {
+    "id": "item-060",
     "name": "Sách thánh",
-    "category": "Công phép"
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-061",
+    "name": "Gươm hiền triết",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-062",
+    "name": "Gươm tận thế",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-063",
+    "name": "Sách Truy Hồn",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-064",
+    "name": "Dây chuyền lục bảo",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-065",
+    "name": "Trượng hỗn mang",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-066",
+    "name": "Huyết trượng",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-067",
+    "name": "Vòng đức hạnh",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-068",
+    "name": "Phượng hoàng lệ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-069",
+    "name": "Mặt nạ ma quái",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-070",
+    "name": "Gươm nguyên tố",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-071",
+    "name": "Sớ ma thuật",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-072",
+    "name": "Nhẫn ma pháp",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-073",
+    "name": "Sách cổ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-074",
+    "name": "Dây chuyền ma thuật",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-075",
+    "name": "Nhẫn Lapis",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-076",
+    "name": "Sách phép",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-077",
+    "name": "Cung Bão Tố",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-078",
+    "name": "Kiếm truy hồn",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-079",
+    "name": "Rìu Leviathan",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-080",
+    "name": "Gươm Loki",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-081",
+    "name": "Cung Gió Lốc",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-082",
+    "name": "Đao truy kích",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-083",
+    "name": "Rìu Gnoll",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-084",
+    "name": "Gươm hiến tế",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-085",
+    "name": "Rựa thợ săn",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-086",
+    "name": "Xạ Nhật Cung",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-087",
+    "name": "Thương Xuyên Phá",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-088",
+    "name": "Vuốt Hung Tàn",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-089",
+    "name": "Cung tà ma",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-090",
+    "name": "Thương khung kiếm",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-091",
+    "name": "Nanh Fenrir",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-092",
+    "name": "Song đao bão táp",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-093",
+    "name": "Gươm sấm sét",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-094",
+    "name": "Phức hợp kiếm",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-095",
+    "name": "Quỷ Kiếm",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-096",
+    "name": "Kiếm Muramasa",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-097",
+    "name": "Thánh kiếm",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-098",
+    "name": "Kiếm Fafnir",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-099",
+    "name": "Thương Longinus",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-100",
+    "name": "Đao Truy Hồn",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-101",
+    "name": "Liềm Đoạt Mệnh",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-102",
+    "name": "Gươm Uriel",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-103",
+    "name": "Phi tiêu",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-104",
+    "name": "Thương đấu sĩ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-105",
+    "name": "Song đao",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-106",
+    "name": "Chùy cổ",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-107",
+    "name": "Kiếm dài",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-108",
+    "name": "Chùy xích",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-109",
+    "name": "Chùy máu",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-110",
+    "name": "Găng tay",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-111",
+    "name": "Dao găm",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
+  },
+  {
+    "id": "item-112",
+    "name": "Kiếm ngắn",
+    "category": "Trang bị / thành phần",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/trang-bi/"
   }
 ]

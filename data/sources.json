@@ -1,0 +1,22 @@
+{
+  "project": "AOV Randomizer",
+  "region": "Vietnam",
+  "snapshot_date": "2026-12-23",
+  "skin_scope": "base heroes only; no skins",
+  "image_policy": "official Garena pages only; direct image URLs are filled by the scheduled official-page image refresh when discoverable",
+  "sources": {
+    "heroes": "https://lienquan.garena.vn/",
+    "items": "https://lienquan.garena.vn/hoc-vien/trang-bi/",
+    "runes": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/",
+    "spells": "https://lienquan.garena.vn/hoc-vien/phu-tro/",
+    "enchantments": "https://lienquan.garena.vn/hoc-vien/phu-hieu/",
+    "modes": "https://lienquan.garena.vn/hoc-vien/che-do-choi/"
+  },
+  "notes": [
+    "Roster names and gameplay catalogs are seeded from the official Garena Vietnam pages observed on 2026-12-23.",
+    "Hero classes are curated from the current public role labels and should be checked against the in-game client.",
+    "Hero lane assignments are intentionally empty until individually verified; Smart Random falls back to the selected class when no lane metadata is verified.",
+    "No direct image URL is invented. The scheduled updater attempts to resolve official image URLs from the official pages.",
+    "Seasonal challenge entries are generic play rules, not a claim that a specific limited-time event is currently open."
+  ]
+}

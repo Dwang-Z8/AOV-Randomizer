@@ -1,14 +1,32 @@
 [
   {
-    "name": "Đấu thường 5v5"
+    "id": "mode-1",
+    "name": "5v5 PVP – Cúp Vinh Quang",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/che-do-choi/"
   },
   {
-    "name": "Đấu hạng"
+    "id": "mode-2",
+    "name": "1v1 PVP – Thành phố đen",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/che-do-choi/"
   },
   {
-    "name": "Đấu 3v3"
+    "id": "mode-3",
+    "name": "3v3 PVP – Đấu trường bộ ba",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/che-do-choi/"
   },
   {
-    "name": "Đấu móc"
+    "id": "mode-4",
+    "name": "5v5 PVP – Bình Nguyên Vô Tận",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/che-do-choi/"
+  },
+  {
+    "id": "mode-5",
+    "name": "5v5 ARAM – Hỗn loạn đường giữa",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/che-do-choi/"
   }
 ]

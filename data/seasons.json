@@ -1,0 +1,26 @@
+[
+  {
+    "id": "season-random-1",
+    "name": "Thử thách theo mùa",
+    "description": "Áp dụng luật vui do nhóm tự chọn; kiểm tra sự kiện trong game trước khi dùng.",
+    "type": "seasonal"
+  },
+  {
+    "id": "season-random-2",
+    "name": "Chế độ sự kiện đang mở",
+    "description": "Chọn một chế độ sự kiện đang hiển thị trong client game.",
+    "type": "seasonal"
+  },
+  {
+    "id": "season-random-3",
+    "name": "Trang bị/chiến trường phiên bản mới",
+    "description": "Ưu tiên thử nghiệm thay đổi mới trong bản cập nhật hiện hành.",
+    "type": "seasonal"
+  },
+  {
+    "id": "season-random-4",
+    "name": "Không dùng nội dung mùa cũ",
+    "description": "Chỉ chọn nội dung còn khả dụng trong phiên bản hiện tại.",
+    "type": "seasonal"
+  }
+]

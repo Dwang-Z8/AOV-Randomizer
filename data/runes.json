@@ -1,17 +1,618 @@
 [
   {
-    "name": "Ngọc Đỏ III"
+    "id": "arcana-001",
+    "name": "Xanh II Giáp phép",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
   },
   {
-    "name": "Ngọc Tím III"
+    "id": "arcana-002",
+    "name": "Xanh I Hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
   },
   {
-    "name": "Ngọc Xanh III"
+    "id": "arcana-003",
+    "name": "Xanh II Hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
   },
   {
-    "name": "Ngọc Công vật lý"
+    "id": "arcana-004",
+    "name": "Xanh III Giáp phép",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
   },
   {
-    "name": "Ngọc Công phép"
+    "id": "arcana-005",
+    "name": "Xanh III Giảm hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-006",
+    "name": "Xanh I Giáp",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-007",
+    "name": "Xanh II Giáp",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-008",
+    "name": "Xanh III Giáp",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-009",
+    "name": "Xanh I Giáp phép",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-010",
+    "name": "Xanh I Máu/Hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-011",
+    "name": "Xanh I Giáp/Giáp phép/Hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-012",
+    "name": "Xanh II Giáp/Giáp phép/Hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-013",
+    "name": "Xanh III Giáp/Giáp phép/Hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-014",
+    "name": "Xanh III Tốc đánh/Xuyên giáp phép",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-015",
+    "name": "Xanh II Tốc đánh/Xuyên giáp phép",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-016",
+    "name": "Xanh I Công vật lý/Xuyên giáp",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-017",
+    "name": "Xanh III Công vật lý/Xuyên giáp",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-018",
+    "name": "Xanh I Hút phép/Giáp",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-019",
+    "name": "Xanh II Hút phép/Giáp",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-020",
+    "name": "Xanh II Công vật lý/Xuyên giáp",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-021",
+    "name": "Xanh III Hút máu phép/Giáp",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-022",
+    "name": "Xanh I Công phép/Hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-023",
+    "name": "Xanh II Công phép/Hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-024",
+    "name": "Xanh III Công phép/Giảm hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-025",
+    "name": "Xanh I Tốc đánh/Xuyên giáp phép",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-026",
+    "name": "Xanh II Máu/Hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-027",
+    "name": "Xanh III Máu tối đa/Giảm hồi chiêu",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-028",
+    "name": "Xanh I Giáp/Giáp phép",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-029",
+    "name": "Xanh II Giáp/Giáp phép",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-030",
+    "name": "Xanh III Giáp/Giáp phép",
+    "category": "Xanh",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-031",
+    "name": "Tím III Tốc đánh/Tốc chạy",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-032",
+    "name": "Tím I Tốc đánh/chạy",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-033",
+    "name": "Tím III Máu tối đa/Hồi máu",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-034",
+    "name": "Tím III Máu/Hồi máu/Tốc chạy",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-035",
+    "name": "Tím II Máu/Hồi máu",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-036",
+    "name": "Tím I Tỷ lệ chí mạng/Máu",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-037",
+    "name": "Tím I Máu/Hồi máu",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-038",
+    "name": "Tím I Máu/Hồi máu/Tốc chạy",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-039",
+    "name": "Tím III Hút máu/Thủ phép",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-040",
+    "name": "Tím II Hút máu/Giáp phép",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-041",
+    "name": "Tím I Hút máu/Giáp phép",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-042",
+    "name": "Tím III Công vật lý/Tốc chạy",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-043",
+    "name": "Tím I Công vật lý/Tốc chạy",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-044",
+    "name": "Tím III Công phép/Hút máu phép",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-045",
+    "name": "Tím II Công/Hút máu phép",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-046",
+    "name": "Tím I Công/Hút máu phép",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-047",
+    "name": "Tím I Máu",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-048",
+    "name": "Tím II Hút máu phép",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-049",
+    "name": "Tím I Hút máu phép",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-050",
+    "name": "Tím I Hút máu",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-051",
+    "name": "Tím III Hút máu phép",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-052",
+    "name": "Tím III Máu tối đa",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-053",
+    "name": "Tím II Tốc đánh/Chạy",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-054",
+    "name": "Tím II Máu/Hồi máu/Tốc chạy",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-055",
+    "name": "Tím II Hút máu",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-056",
+    "name": "Tím II Tỷ lệ chí mạng/Máu",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-057",
+    "name": "Tím II Công vật lý/Tốc chạy",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-058",
+    "name": "Tím II Máu tối đa",
+    "category": "Tím",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-059",
+    "name": "Đỏ III Công phép",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-060",
+    "name": "Đỏ III Công vật lý",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-061",
+    "name": "Đỏ III Công vật lý/Xuyên giáp",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-062",
+    "name": "Đỏ III Công vật lý/Hút máu",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-063",
+    "name": "Đỏ III Tỉ lệ chí mạng/Sát thương chí mạng",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-064",
+    "name": "Đỏ III Công phép/Xuyên thủ phép",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-065",
+    "name": "Đỏ III Công phép/Tốc đánh",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-066",
+    "name": "Đỏ III Tỉ lệ chí mạng",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-067",
+    "name": "Đỏ III Tốc đánh/Tỉ lệ chí mạng",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-068",
+    "name": "Đỏ II Công vật lý/Xuyên giáp",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-069",
+    "name": "Đỏ II Công vật lý",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-070",
+    "name": "Đỏ II Tốc đánh/Tỷ lệ chí mạng",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-071",
+    "name": "Đỏ II Công phép/Xuyên giáp phép",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-072",
+    "name": "Đỏ II Công phép",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-073",
+    "name": "Đỏ II Tỉ lệ chí mạng",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-074",
+    "name": "Đỏ II Tỉ lệ chí mạng/Sát thương chí mạng",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-075",
+    "name": "Đỏ II Công phép/Tốc đánh",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-076",
+    "name": "Đỏ II Công vật lý/Hút máu",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-077",
+    "name": "Đỏ II Tốc đánh/Máu/Giáp",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-078",
+    "name": "Đỏ III Tốc đánh/Máu/Giáp",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-079",
+    "name": "Đỏ I Tốc đánh/Tỷ lệ chí mạng",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-080",
+    "name": "Đỏ I Tỷ lệ chí mạng",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-081",
+    "name": "Đỏ I Công phép/Tốc đánh",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-082",
+    "name": "Đỏ I Công/Xuyên giáp phép",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-083",
+    "name": "Đỏ I Tốc đánh/Máu/Giáp",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-084",
+    "name": "Đỏ I Tỷ lệ/Sát thương chí mạng",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-085",
+    "name": "Đỏ I Công vật lý/Hút máu",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-086",
+    "name": "Đỏ I Công vật lý/Xuyên giáp",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-087",
+    "name": "Đỏ I Công vật lý",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
+  },
+  {
+    "id": "arcana-088",
+    "name": "Đỏ I Công phép",
+    "category": "Đỏ",
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/bang-ngoc/"
   }
 ]

@@ -1,83 +1,1002 @@
 [
   {
-    "id": "valhein",
-    "name": "Valhein",
-    "classes": [
-      "Xạ thủ"
-    ],
-    "lanes": [
-      "Đường Rồng (AD)"
-    ],
-    "image": ""
-  },
-  {
-    "id": "krixi",
-    "name": "Krixi",
+    "id": "evita",
+    "name": "Evita",
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [
-      "Đường giữa"
-    ],
-    "image": ""
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
   },
   {
-    "id": "arthur",
-    "name": "Arthur",
+    "id": "tamyn",
+    "name": "Tamyn",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "flowborn",
+    "name": "Flowborn",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "dyadia",
+    "name": "Dyadia",
+    "classes": [
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "edras",
+    "name": "Edras",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "goverra",
+    "name": "Goverra",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "heino",
+    "name": "Heino",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "billow",
+    "name": "Billow",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "bolt-baron",
+    "name": "Bolt Baron",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "biron",
+    "name": "Biron",
     "classes": [
       "Đấu sĩ",
       "Đỡ đòn"
     ],
-    "lanes": [
-      "Caesar Lane"
-    ],
-    "image": ""
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
   },
   {
-    "id": "butterfly",
-    "name": "Butterfly",
+    "id": "dolia",
+    "name": "Dolia",
+    "classes": [
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "charlotte",
+    "name": "Charlotte",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "tachi",
+    "name": "Tachi",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "dirak",
+    "name": "Dirak",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "qi",
+    "name": "Qi",
+    "classes": [
+      "Đấu sĩ",
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "erin",
+    "name": "Erin",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "ming",
+    "name": "Ming",
+    "classes": [
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "bijan",
+    "name": "Bijan",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "bonnie",
+    "name": "Bonnie",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "teeri",
+    "name": "Teeri",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "yue",
+    "name": "Yue",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "yan",
+    "name": "Yan",
+    "classes": [
+      "Đấu sĩ",
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "aya",
+    "name": "Aya",
+    "classes": [
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "aoi",
+    "name": "Aoi",
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [
-      "Đi rừng"
-    ],
-    "image": ""
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
   },
   {
-    "id": "alice",
-    "name": "Alice",
+    "id": "iggy",
+    "name": "Iggy",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "bright",
+    "name": "Bright",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "lorion",
+    "name": "Lorion",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "dextra",
+    "name": "Dextra",
+    "classes": [
+      "Đấu sĩ",
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "sinestrea",
+    "name": "Sinestrea",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "thorne",
+    "name": "Thorne",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "allain",
+    "name": "Allain",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "zata",
+    "name": "Zata",
+    "classes": [
+      "Pháp sư",
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "rouie",
+    "name": "Rouie",
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [
-      "Trợ thủ"
-    ],
-    "image": ""
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
   },
   {
-    "id": "thane",
-    "name": "Thane",
+    "id": "laville",
+    "name": "Laville",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "paine",
+    "name": "Paine",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "ata",
+    "name": "Ata",
+    "classes": [
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "keera",
+    "name": "Keera",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "ishar",
+    "name": "Ishar",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "elandorr",
+    "name": "Eland’orr",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "krizzix",
+    "name": "Krizzix",
+    "classes": [
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "volkath",
+    "name": "Volkath",
+    "classes": [
+      "Đấu sĩ",
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "celica",
+    "name": "Celica",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "zip",
+    "name": "Zip",
+    "classes": [
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "enzo",
+    "name": "Enzo",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "yena",
+    "name": "Yena",
+    "classes": [
+      "Đấu sĩ",
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "errol",
+    "name": "Errol",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "capheny",
+    "name": "Capheny",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "hayate",
+    "name": "Hayate",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "darcy",
+    "name": "D’Arcy",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "veres",
+    "name": "Veres",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "florentino",
+    "name": "Florentino",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "sephera",
+    "name": "Sephera",
+    "classes": [
+      "Trợ thủ",
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "quillen",
+    "name": "Quillen",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "wiro",
+    "name": "Wiro",
+    "classes": [
+      "Đỡ đòn",
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "richter",
+    "name": "Richter",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "elsu",
+    "name": "Elsu",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "ybneth",
+    "name": "Y’bneth",
+    "classes": [
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "amily",
+    "name": "Amily",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "annette",
+    "name": "Annette",
+    "classes": [
+      "Trợ thủ",
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "baldum",
+    "name": "Baldum",
     "classes": [
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [
-      "Trợ thủ",
-      "Caesar Lane"
-    ],
-    "image": ""
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
   },
   {
-    "id": "violet",
-    "name": "Violet",
+    "id": "roxie",
+    "name": "Roxie",
+    "classes": [
+      "Đấu sĩ",
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "marja",
+    "name": "Marja",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "rourke",
+    "name": "Rourke",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "arum",
+    "name": "Arum",
+    "classes": [
+      "Đỡ đòn",
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "wisp",
+    "name": "Wisp",
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [
-      "Đường Rồng (AD)"
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "the-flash",
+    "name": "The Flash",
+    "classes": [
+      "Pháp sư",
+      "Sát thủ"
     ],
-    "image": ""
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "max",
+    "name": "Max",
+    "classes": [
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "liliana",
+    "name": "Liliana",
+    "classes": [
+      "Pháp sư",
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "tulen",
+    "name": "Tulen",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "omen",
+    "name": "Omen",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "lindis",
+    "name": "Lindis",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "teemee",
+    "name": "TeeMee",
+    "classes": [
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "moren",
+    "name": "Moren",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "kilgroth",
+    "name": "Kil’Groth",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "xeniel",
+    "name": "Xeniel",
+    "classes": [
+      "Trợ thủ",
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "wonder-woman",
+    "name": "Wonder Woman",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "superman",
+    "name": "Superman",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "telannas",
+    "name": "Tel’Annas",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "astrid",
+    "name": "Astrid",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "ryoma",
+    "name": "Ryoma",
+    "classes": [
+      "Đấu sĩ",
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "stuart",
+    "name": "Stuart",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "arduin",
+    "name": "Arduin",
+    "classes": [
+      "Đấu sĩ",
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "zill",
+    "name": "Zill",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "murad",
+    "name": "Murad",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "ignis",
+    "name": "Ignis",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "zuka",
+    "name": "Zuka",
+    "classes": [
+      "Đấu sĩ",
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "airi",
+    "name": "Airi",
+    "classes": [
+      "Đấu sĩ",
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "kaine",
+    "name": "Kaine",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "lauriel",
+    "name": "Lauriel",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
   },
   {
     "id": "raz",
@@ -86,23 +1005,329 @@
       "Pháp sư",
       "Sát thủ"
     ],
-    "lanes": [
-      "Đường giữa",
-      "Đi rừng"
-    ],
-    "image": ""
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
   },
   {
-    "id": "lubu",
-    "name": "Lữ Bố",
+    "id": "skud",
+    "name": "Skud",
     "classes": [
+      "Đấu sĩ",
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "preyta",
+    "name": "Preyta",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "ilumia",
+    "name": "Ilumia",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "slimz",
+    "name": "Slimz",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "arthur",
+    "name": "Arthur",
+    "classes": [
+      "Đấu sĩ",
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "kriknak",
+    "name": "Kriknak",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "ng-kh-ng",
+    "name": "Ngộ Không",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "maloch",
+    "name": "Maloch",
+    "classes": [
+      "Đấu sĩ",
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "helen",
+    "name": "Helen",
+    "classes": [
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "jinna",
+    "name": "Jinna",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "cresht",
+    "name": "Cresht",
+    "classes": [
+      "Đỡ đòn",
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "natalya",
+    "name": "Natalya",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "lumburr",
+    "name": "Lumburr",
+    "classes": [
+      "Đỡ đòn",
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "fennik",
+    "name": "Fennik",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "aleister",
+    "name": "Aleister",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "grakk",
+    "name": "Grakk",
+    "classes": [
+      "Đỡ đòn",
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "nakroth",
+    "name": "Nakroth",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "taara",
+    "name": "Taara",
+    "classes": [
+      "Đỡ đòn",
       "Đấu sĩ"
     ],
-    "lanes": [
-      "Caesar Lane",
-      "Đi rừng"
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "toro",
+    "name": "Toro",
+    "classes": [
+      "Đỡ đòn",
+      "Trợ thủ"
     ],
-    "image": ""
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "yorn",
+    "name": "Yorn",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "gildur",
+    "name": "Gildur",
+    "classes": [
+      "Pháp sư",
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "alice",
+    "name": "Alice",
+    "classes": [
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "azzenka",
+    "name": "Azzen’Ka",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "ormarr",
+    "name": "Ormarr",
+    "classes": [
+      "Đỡ đòn",
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "butterfly",
+    "name": "Butterfly",
+    "classes": [
+      "Sát thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "violet",
+    "name": "Violet",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "chaugnar",
+    "name": "Chaugnar",
+    "classes": [
+      "Trợ thủ",
+      "Đỡ đòn"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "i-u-thuy-n",
+    "name": "Điêu Thuyền",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
   },
   {
     "id": "zephys",
@@ -111,10 +1336,122 @@
       "Đấu sĩ",
       "Sát thủ"
     ],
-    "lanes": [
-      "Đi rừng",
-      "Caesar Lane"
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "kahlii",
+    "name": "Kahlii",
+    "classes": [
+      "Pháp sư"
     ],
-    "image": ""
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "omega",
+    "name": "Omega",
+    "classes": [
+      "Đỡ đòn",
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "tri-u-v-n",
+    "name": "Triệu Vân",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "mganga",
+    "name": "Mganga",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "krixi",
+    "name": "Krixi",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "mina",
+    "name": "Mina",
+    "classes": [
+      "Đỡ đòn",
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "l-b",
+    "name": "Lữ Bố",
+    "classes": [
+      "Đấu sĩ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "veera",
+    "name": "Veera",
+    "classes": [
+      "Pháp sư"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "thane",
+    "name": "Thane",
+    "classes": [
+      "Đỡ đòn",
+      "Trợ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
+  },
+  {
+    "id": "valhein",
+    "name": "Valhein",
+    "classes": [
+      "Xạ thủ"
+    ],
+    "lanes": [],
+    "image": "",
+    "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
+    "metadata_status": "role-curated; lane-needs-verification"
   }
 ]
