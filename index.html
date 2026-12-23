@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="AOV Randomizer - vòng quay thử thách Liên Quân Mobile">
+  <title>AOV Randomizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">A<span>R</span></span><span><b>AOV RANDOMIZER</b><small>YOUR MATCH. YOUR RULES.</small></span></a>
+  <div class="top-actions"><span class="status"><i id="statusDot"></i><span id="dataStatus">Đang tải dữ liệu…</span></span><button class="icon-btn" id="refreshData" title="Tải lại dữ liệu">↻</button><button class="gold-btn small" id="quickAll">RANDOMIZE ALL ↗</button></div>
+</header>
+<main class="shell">
+  <section class="hero">
+    <div><div class="eyebrow">CUSTOM MATCH GENERATOR</div><h1>LET <em>FATE</em><br>CHOOSE YOUR HERO.</h1><p>Quay lane, quay chất tướng, lọc danh sách hợp lệ rồi mới quay tướng. Tạo luật chơi riêng cho hội bạn.</p><div class="hero-tags"><span>● 3 PLAYERS</span><span>● SMART RANDOM</span><span>● LOCAL SAVE</span></div></div>
+    <div class="hero-emblem"><div class="orbit"></div><div class="orbit second"></div><b>AOV</b><span>RANDOM CHALLENGE</span></div>
+  </section>
+
+  <section class="panel players-panel">
+    <div class="section-head"><div><div class="eyebrow">THE SQUAD</div><h2>ĐỘI HÌNH NGƯỜI CHƠI</h2></div><span class="muted">Tên người chơi được lưu trên thiết bị</span></div>
+    <div class="players" id="players">
+      <label class="player"><small>PLAYER 01</small><span class="avatar">Y</span><input value="Quang" aria-label="Người chơi 1"></label>
+      <label class="player"><small>PLAYER 02</small><span class="avatar">K</span><input value="Đạt" aria-label="Người chơi 2"></label>
+      <label class="player"><small>PLAYER 03</small><span class="avatar">D</span><input value="Kiệt" aria-label="Người chơi 3"></label>
+    </div>
+  </section>
+
+  <div class="layout">
+    <section class="main-col">
+      <div class="section-head"><div><div class="eyebrow">SPIN YOUR DESTINY</div><h2>VÒNG QUAY</h2></div><div class="head-actions"><button class="line-btn" id="clearResult">XÓA KẾT QUẢ</button><button class="gold-btn" id="spinAll">QUAY TẤT CẢ ✦</button></div></div>
+      <section class="panel wheel-panel">
+        <div class="wheel-label"><b id="wheelTitle">01 · RANDOM LANE</b><span id="wheelStep">1 / 8</span></div>
+        <div class="wheel-wrap"><div class="pointer"></div><canvas id="wheel" width="600" height="600"></canvas><div class="wheel-hub"><b>AR</b><small>SPIN</small></div></div>
+        <div class="wheel-result"><small>KẾT QUẢ</small><strong id="wheelResult">CHỌN VÒNG QUAY ĐỂ BẮT ĐẦU</strong><span id="wheelHint">Kết quả sẽ xuất hiện tại đây</span></div>
+        <div class="wheel-actions"><button class="line-btn" id="prevWheel">← TRƯỚC</button><button class="gold-btn spin-button" id="spinCurrent">QUAY NGAY ✦</button><button class="line-btn" id="nextWheel">TIẾP →</button></div>
+      </section>
+      <div class="wheel-tabs" id="wheelTabs"></div>
+      <div class="section-head result-head"><div><div class="eyebrow">MATCH OUTPUT</div><h2>KẾT QUẢ CHO CẢ NHÓM</h2></div><span class="muted" id="matchDate"></span></div>
+      <div class="result-grid" id="matchResults"><div class="empty">Chưa có kết quả. Nhấn <b>QUAY TẤT CẢ</b> để tạo luật cho cả nhóm.</div></div>
+    </section>
+
+    <aside class="side-col">
+      <section class="panel side-panel">
+        <div class="section-head compact"><div><div class="eyebrow">GAME DATABASE</div><h2>THƯ VIỆN DỮ LIỆU</h2></div><span class="pill" id="dataPill">LOCAL</span></div>
+        <div class="stats"><div><b id="heroCount">0</b><small>TƯỚNG</small></div><div><b id="itemCount">0</b><small>TRANG BỊ</small></div><div><b id="runeCount">0</b><small>NGỌC</small></div><div><b id="spellCount">0</b><small>PHÉP BỔ TRỢ</small></div></div>
+        <p class="note">Dữ liệu trong thư mục <code>data/</code> là nguồn website sử dụng. Hãy thay bằng danh sách đã kiểm chứng theo máy chủ Việt Nam sau mỗi bản cập nhật.</p>
+        <button class="line-btn full" id="jumpLibrary">XEM THƯ VIỆN ↓</button>
+      </section>
+      <section class="panel side-panel">
+        <div class="section-head compact"><div><div class="eyebrow">RULE SETTINGS</div><h2>TÙY CHỈNH</h2></div></div>
+        <label class="toggle"><span><b>Smart Random</b><small>Lọc tướng theo lane + class</small></span><input id="smartMode" type="checkbox" checked><i></i></label>
+        <label class="toggle"><span><b>Không trùng tướng</b><small>Trong cùng một lần random</small></span><input id="noRepeat" type="checkbox" checked><i></i></label>
+        <label class="toggle"><span><b>Thử thách dị</b><small>Bật luật khó / vui nhộn</small></span><input id="wild" type="checkbox" checked><i></i></label>
+        <label class="toggle"><span><b>Random theo từng người</b><small>Mỗi người một kết quả riêng</small></span><input id="perPlayer" type="checkbox" checked><i></i></label>
+        <div class="field"><label for="pickerMode">Cách chọn tướng</label><select id="pickerMode"><option value="random">Website tự random tướng</option><option value="assigned">Người kế tiếp chọn tướng</option></select></div>
+        <div class="field"><label for="roundCount">Số trận trong phiên</label><select id="roundCount"><option>1</option><option selected>5</option><option>10</option></select></div>
+      </section>
+      <section class="panel side-panel">
+        <div class="section-head compact"><div><div class="eyebrow">RECENT MATCHES</div><h2>LỊCH SỬ</h2></div><button class="text-btn" id="clearHistory">XÓA</button></div>
+        <div id="historyList" class="history-list"><span class="muted">Chưa có trận nào.</span></div>
+      </section>
+    </aside>
+  </div>
+
+  <section class="panel library" id="library">
+    <div class="section-head library-head"><div><div class="eyebrow">EXPLORE THE ARENA</div><h2>THƯ VIỆN GAME</h2></div><div class="filters"><input id="search" type="search" placeholder="Tìm kiếm…"><select id="libraryType"><option value="heroes">Tướng</option><option value="items">Trang bị</option><option value="runes">Ngọc</option><option value="spells">Phép bổ trợ</option><option value="enchantments">Phù hiệu</option><option value="modes">Chế độ</option></select></div></div>
+    <div class="library-grid" id="libraryGrid"></div><div class="library-foot"><span id="libraryCount" class="muted"></span><span class="muted">Fan-made · Không liên kết với Garena / TiMi Studios.</span></div>
+  </section>
+  <footer><b>AOV RANDOMIZER</b><span>Unofficial fan-made tool for friendly matches.</span><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB PAGES READY ↗</a></footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="./app.js"></script>
+</body></html>
