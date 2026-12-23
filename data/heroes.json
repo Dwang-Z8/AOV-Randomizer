@@ -5,10 +5,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "tamyn",
@@ -16,10 +18,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "flowborn",
@@ -27,10 +31,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "dyadia",
@@ -38,10 +44,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "edras",
@@ -49,10 +57,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "goverra",
@@ -60,10 +70,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "heino",
@@ -71,10 +83,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "billow",
@@ -82,10 +96,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "bolt-baron",
@@ -93,10 +109,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "biron",
@@ -105,10 +123,12 @@
       "Đấu sĩ",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "dolia",
@@ -116,10 +136,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "charlotte",
@@ -127,10 +149,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "tachi",
@@ -138,10 +162,13 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane",
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "dirak",
@@ -149,10 +176,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "qi",
@@ -161,10 +190,12 @@
       "Đấu sĩ",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "erin",
@@ -172,10 +203,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "ming",
@@ -183,10 +216,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "bijan",
@@ -194,10 +229,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "bonnie",
@@ -205,10 +242,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "teeri",
@@ -216,10 +255,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "yue",
@@ -227,10 +268,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "yan",
@@ -239,10 +282,13 @@
       "Đấu sĩ",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane",
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "aya",
@@ -250,10 +296,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "aoi",
@@ -261,10 +309,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "iggy",
@@ -272,10 +322,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "bright",
@@ -283,10 +335,13 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng",
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "lorion",
@@ -294,10 +349,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "dextra",
@@ -306,10 +363,12 @@
       "Đấu sĩ",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "sinestrea",
@@ -317,10 +376,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "thorne",
@@ -328,10 +389,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "allain",
@@ -339,10 +402,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "zata",
@@ -351,10 +416,13 @@
       "Pháp sư",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng",
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "rouie",
@@ -362,10 +430,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "laville",
@@ -373,10 +443,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "paine",
@@ -384,10 +456,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "ata",
@@ -395,10 +469,12 @@
     "classes": [
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "keera",
@@ -406,10 +482,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "ishar",
@@ -417,10 +495,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "elandorr",
@@ -428,10 +508,13 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng",
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "krizzix",
@@ -439,10 +522,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "volkath",
@@ -451,10 +536,13 @@
       "Đấu sĩ",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane",
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "celica",
@@ -462,10 +550,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "zip",
@@ -473,10 +563,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "enzo",
@@ -484,10 +576,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "yena",
@@ -496,10 +590,12 @@
       "Đấu sĩ",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "errol",
@@ -507,10 +603,13 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane",
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "capheny",
@@ -518,10 +617,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "hayate",
@@ -529,10 +630,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "darcy",
@@ -540,10 +643,13 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng",
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "veres",
@@ -551,10 +657,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "florentino",
@@ -562,10 +670,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "sephera",
@@ -574,10 +684,13 @@
       "Trợ thủ",
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa",
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "quillen",
@@ -585,10 +698,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "wiro",
@@ -597,10 +712,12 @@
       "Đỡ đòn",
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "richter",
@@ -608,10 +725,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "elsu",
@@ -619,10 +738,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "ybneth",
@@ -630,10 +751,12 @@
     "classes": [
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "amily",
@@ -641,10 +764,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "annette",
@@ -653,10 +778,13 @@
       "Trợ thủ",
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa",
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "baldum",
@@ -665,10 +793,12 @@
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "roxie",
@@ -677,10 +807,12 @@
       "Đấu sĩ",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "marja",
@@ -688,10 +820,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "rourke",
@@ -699,10 +833,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "arum",
@@ -711,10 +847,12 @@
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "wisp",
@@ -722,10 +860,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "the-flash",
@@ -734,10 +874,13 @@
       "Pháp sư",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng",
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "max",
@@ -745,10 +888,13 @@
     "classes": [
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane",
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "liliana",
@@ -757,10 +903,12 @@
       "Pháp sư",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "tulen",
@@ -768,10 +916,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "omen",
@@ -779,10 +929,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "lindis",
@@ -790,10 +942,13 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng",
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "teemee",
@@ -801,10 +956,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "moren",
@@ -812,10 +969,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "kilgroth",
@@ -823,10 +982,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "xeniel",
@@ -835,10 +996,12 @@
       "Trợ thủ",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "wonder-woman",
@@ -846,10 +1009,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "superman",
@@ -857,10 +1022,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "telannas",
@@ -868,10 +1035,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "astrid",
@@ -879,10 +1048,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "ryoma",
@@ -891,10 +1062,12 @@
       "Đấu sĩ",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "stuart",
@@ -902,10 +1075,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "arduin",
@@ -914,10 +1089,12 @@
       "Đấu sĩ",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "zill",
@@ -925,10 +1102,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "murad",
@@ -936,10 +1115,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "ignis",
@@ -947,10 +1128,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "zuka",
@@ -959,10 +1142,12 @@
       "Đấu sĩ",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "airi",
@@ -971,10 +1156,12 @@
       "Đấu sĩ",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "kaine",
@@ -982,10 +1169,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "lauriel",
@@ -993,10 +1182,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "raz",
@@ -1005,10 +1196,13 @@
       "Pháp sư",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng",
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "skud",
@@ -1017,10 +1211,12 @@
       "Đấu sĩ",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "preyta",
@@ -1028,10 +1224,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "ilumia",
@@ -1039,10 +1237,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "slimz",
@@ -1050,10 +1250,13 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng",
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "arthur",
@@ -1062,10 +1265,12 @@
       "Đấu sĩ",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "kriknak",
@@ -1073,10 +1278,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "ng-kh-ng",
@@ -1084,10 +1291,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "maloch",
@@ -1096,10 +1305,13 @@
       "Đấu sĩ",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane",
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "helen",
@@ -1107,10 +1319,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "jinna",
@@ -1118,10 +1332,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "cresht",
@@ -1130,10 +1346,12 @@
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "natalya",
@@ -1141,10 +1359,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "lumburr",
@@ -1153,10 +1373,12 @@
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "fennik",
@@ -1164,10 +1386,13 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng",
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "aleister",
@@ -1175,10 +1400,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "grakk",
@@ -1187,10 +1414,12 @@
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "nakroth",
@@ -1198,10 +1427,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "taara",
@@ -1210,10 +1441,12 @@
       "Đỡ đòn",
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "toro",
@@ -1222,10 +1455,12 @@
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "yorn",
@@ -1233,10 +1468,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "gildur",
@@ -1245,10 +1482,13 @@
       "Pháp sư",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa",
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "alice",
@@ -1256,10 +1496,12 @@
     "classes": [
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "azzenka",
@@ -1267,10 +1509,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "ormarr",
@@ -1279,10 +1523,12 @@
       "Đỡ đòn",
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "butterfly",
@@ -1290,10 +1536,12 @@
     "classes": [
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "violet",
@@ -1301,10 +1549,12 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "chaugnar",
@@ -1313,10 +1563,12 @@
       "Trợ thủ",
       "Đỡ đòn"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "i-u-thuy-n",
@@ -1324,10 +1576,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "zephys",
@@ -1336,10 +1590,12 @@
       "Đấu sĩ",
       "Sát thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đi rừng"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "kahlii",
@@ -1347,10 +1603,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "omega",
@@ -1359,10 +1617,12 @@
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "tri-u-v-n",
@@ -1370,10 +1630,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "mganga",
@@ -1381,10 +1643,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "krixi",
@@ -1392,10 +1656,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "mina",
@@ -1404,10 +1670,12 @@
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "l-b",
@@ -1415,10 +1683,12 @@
     "classes": [
       "Đấu sĩ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Caesar Lane"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "veera",
@@ -1426,10 +1696,12 @@
     "classes": [
       "Pháp sư"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường giữa"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "thane",
@@ -1438,10 +1710,12 @@
       "Đỡ đòn",
       "Trợ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Trợ thủ"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   },
   {
     "id": "valhein",
@@ -1449,9 +1723,11 @@
     "classes": [
       "Xạ thủ"
     ],
-    "lanes": [],
+    "lanes": [
+      "Đường Rồng (AD)"
+    ],
     "image": "",
     "official_url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/",
-    "metadata_status": "role-curated; lane-needs-verification"
+    "metadata_status": "curated-common-lanes; verify against current meta"
   }
 ]
