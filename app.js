@@ -1,7 +1,7 @@
 /* AOV Randomizer v1.2 - fixed local JSON loader + 10 dependent wheels */
 const FILES = {
-  heroes: "heroes.json", items: "items.json", runes: "runes.json",
-  spells: "spells.json", enchantments: "enchantments.json", modes: "modes.json"
+  heroes: "heroes.json", items: "items.json",
+  spells: "spells.json", seasons: "seasons.json", updates: "updates.json"
 };
 const SAMPLE = {
   heroes: [
@@ -20,7 +20,9 @@ const SAMPLE = {
   runes:["Ngọc Đỏ III","Ngọc Tím III","Ngọc Xanh III"].map(name=>({name})),
   spells:["Tốc biến","Trừng trị","Bộc phá","Cấp cứu","Thanh tẩy","Tốc hành","Gầm thét","Ngất ngư"].map(name=>({name})),
   enchantments:["Tháp quang minh","Vực hỗn mang","Rừng nguyên sinh","Thành khởi nguyên"].map(name=>({name})),
-  modes:["Đấu thường 5v5","Đấu hạng","Đấu 3v3","Đấu móc"].map(name=>({name}))
+  modes:["5v5 PVP – Bình Nguyên Vô Tận","5v5 ARAM – Hỗn loạn đường giữa","1v1 PVP – Thành phố đen","3v3 PVP – Đấu trường bộ ba"].map(name=>({name})),
+  seasons:["Thử thách theo mùa","Chế độ sự kiện đang mở","Ưu tiên nội dung phiên bản mới"].map(name=>({name})),
+  updates:[{name:"Thông tin cập nhật chính thức",official_url:"https://lienquan.garena.vn/"}]
 };
 const LANES=["Caesar Lane","Đi rừng","Đường giữa","Đường Rồng (AD)","Trợ thủ"];
 const CLASSES=["Đấu sĩ","Pháp sư","Xạ thủ","Sát thủ","Đỡ đòn","Trợ thủ"];
@@ -33,10 +35,8 @@ const WHEELS=[
   {id:"build",title:"RANDOM BUILD",items:BUILDS},
   {id:"item",title:"RANDOM ITEM",items:[]},
   {id:"spell",title:"RANDOM SPELL",items:[]},
-  {id:"rune",title:"RANDOM ARCANA",items:[]},
-  {id:"enchantment",title:"RANDOM ENCHANTMENT",items:[]},
   {id:"challenge",title:"RANDOM CHALLENGE",items:CHALLENGES},
-  {id:"mode",title:"RANDOM MODE",items:[]}
+  {id:"season",title:"RANDOM SEASONAL",items:[]}
 ];
 const S={data:{...SAMPLE},current:0,rotation:0,busy:false,out:{},results:[],history:[]};
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -66,19 +66,16 @@ async function loadData(show=false){
   WHEELS.find(w=>w.id==="hero").items=loaded.heroes.map(nm);
   WHEELS.find(w=>w.id==="item").items=loaded.items.map(nm);
   WHEELS.find(w=>w.id==="spell").items=loaded.spells.map(nm);
-  WHEELS.find(w=>w.id==="rune").items=loaded.runes.map(nm);
-  WHEELS.find(w=>w.id==="enchantment").items=loaded.enchantments.map(nm);
-  WHEELS.find(w=>w.id==="mode").items=loaded.modes.map(nm);
+  WHEELS.find(w=>w.id==="season").items=loaded.seasons.map(nm);
   for(const w of WHEELS)if(!w.items.length)w.items=["Chưa có dữ liệu"];
   $("#heroCount").textContent=loaded.heroes.length;
   $("#itemCount").textContent=loaded.items.length;
-  $("#runeCount").textContent=loaded.runes.length;
   $("#spellCount").textContent=loaded.spells.length;
-  $("#dataStatus").textContent=ok===6?"Đã tải đủ 6 bộ dữ liệu":`Đã tải ${ok}/6 bộ dữ liệu`;
+  $("#dataStatus").textContent=ok===5?"Đã tải đủ 5 bộ dữ liệu":`Đã tải ${ok}/5 bộ dữ liệu`;
   $("#statusDot").style.background=ok?"#5bd6a0":"#e9b75a";
-  $("#dataPill").textContent=ok===6?"SYNCED":"PARTIAL";
+  $("#dataPill").textContent=ok===5?"SYNCED":"PARTIAL";
   renderTabs();drawWheel();renderLibrary();
-  if(show)toast(ok===6?"Đã tải lại đủ dữ liệu.":errors.join(" | "));
+  if(show)toast(ok===8?"Đã tải lại đủ dữ liệu.":errors.join(" | "));
 }
 function activeItems(){
   const w=WHEELS[S.current];
@@ -87,7 +84,7 @@ function activeItems(){
   const cls=S.out.class,lane=S.out.lane;
   if($("#smartMode")?.checked){
     if(cls)pool=pool.filter(h=>classes(h).includes(cls));
-    if(lane)pool=pool.filter(h=>lanes(h).includes(lane));
+    if(lane){const lanePool=pool.filter(h=>lanes(h).includes(lane));if(lanePool.length)pool=lanePool;}
   }
   return pool.map(nm);
 }
@@ -154,13 +151,11 @@ async function randomizeAll(){
     const build=await spin(3);
     const item=await spin(4);
     const spell=await spin(5);
-    const rune=await spin(6);
-    const enchantment=await spin(7);
     let challenge;
-    if($("#wild").checked)challenge=await spin(8);else{challenge="Không có thử thách";S.out.challenge=challenge}
-    const mode=await spin(9);
+    if($("#wild").checked)challenge=await spin(6);else{challenge="Không có thử thách";S.out.challenge=challenge}
+    const seasonal=await spin(7);
     const picker= $("#pickerMode").value==="assigned"?names[(i+names.length-1)%names.length]+" chọn cho "+player:"Website random";
-    S.results.push({player,lane,cls,hero,build,item,spell,rune,enchantment,challenge,mode,picker});
+    S.results.push({player,lane,cls,hero,build,item,spell,challenge,seasonal,picker});
   }
   renderResults();
   if(S.results.length){const hist={date:new Date().toISOString(),results:S.results.map(r=>({...r,hero:nm(r.hero)}))};S.history.unshift(hist);S.history=S.history.slice(0,20);localStorage.setItem("aov-randomizer-history",JSON.stringify(S.history));renderHistory();toast("Đã tạo kết quả cho nhóm!")}
@@ -168,7 +163,7 @@ async function randomizeAll(){
 function renderResults(){
   if(!S.results.length){$("#matchResults").innerHTML='<div class="empty">Chưa tạo được kết quả. Hãy kiểm tra class và lane trong heroes.json.</div>';return}
   $("#matchDate").textContent=new Date().toLocaleString("vi-VN");
-  $("#matchResults").innerHTML=S.results.map(r=>{const im=img(r.hero);return `<article class="result-card"><h3>${safe(r.player)}</h3><div class="hero-result">${im?`<img src="${safe(im)}" alt="">`:`<div class="avatar">⚔</div>`}<div><b>${safe(nm(r.hero))}</b><small>${safe(r.lane)} · ${safe(r.cls)}</small></div></div><div class="result-line"><b>Người chọn:</b> ${safe(r.picker)}</div><div class="result-line"><b>Build:</b> ${safe(r.build)}</div><div class="result-line"><b>Trang bị:</b> ${safe(r.item)}</div><div class="result-line"><b>Phép:</b> ${safe(r.spell)}</div><div class="result-line"><b>Ngọc:</b> ${safe(r.rune)}</div><div class="result-line"><b>Phù hiệu:</b> ${safe(r.enchantment)}</div><div class="result-line"><b>Thử thách:</b> ${safe(r.challenge)}</div><div class="result-line"><b>Chế độ:</b> ${safe(r.mode)}</div></article>`}).join("");
+  $("#matchResults").innerHTML=S.results.map(r=>{const im=img(r.hero);return `<article class="result-card"><div class="result-card-top"><h3>${safe(r.player)}</h3><span class="result-badge">${safe(r.lane)}</span></div><div class="hero-result">${im?`<img src="${safe(im)}" alt="">`:`<div class="avatar">⚔</div>`}<div><b>${safe(nm(r.hero))}</b><small>${safe(r.cls)}</small></div></div><div class="result-line"><b>Người chọn:</b> ${safe(r.picker)}</div><div class="result-line"><b>Kiểu build:</b> ${safe(r.build)}</div><div class="result-line"><b>Trang bị ngẫu nhiên:</b> ${safe(r.item)}</div><div class="result-line"><b>Phép bổ trợ:</b> ${safe(r.spell)}</div><div class="result-line"><b>Thử thách:</b> ${safe(r.challenge)}</div><div class="result-line"><b>Thử thách mùa:</b> ${safe(r.seasonal||"—")}</div></article>`}).join("");
 }
 function renderHistory(){
   const el=$("#historyList");if(!el)return;
@@ -178,7 +173,7 @@ function renderLibrary(){
   const type=$("#libraryType").value,term=$("#search").value.toLowerCase(),items=S.data[type]||[];
   const filtered=items.filter(x=>nm(x).toLowerCase().includes(term));
   $("#libraryCount").textContent=`Hiển thị ${filtered.length} / ${items.length} mục`;
-  $("#libraryGrid").innerHTML=filtered.slice(0,120).map(x=>{const image=img(x),sub=classes(x).join(" · ")||x.category||x.type||"";return `<article class="library-card">${image?`<img loading="lazy" src="${safe(image)}" alt="">`:`<div class="placeholder-art">AOV</div>`}<div><b>${safe(nm(x))}</b><small>${safe(sub)}</small></div></article>`}).join("")||'<div class="empty">Không tìm thấy dữ liệu.</div>';
+  $("#libraryGrid").innerHTML=filtered.slice(0,120).map(x=>{const image=img(x),sub=classes(x).join(" · ")||x.category||x.type||"";return `<article class="library-card"><a href="${safe(x.official_url||"https://lienquan.garena.vn/hoc-vien/")}" target="_blank" rel="noreferrer">${image?`<img loading="lazy" src="${safe(image)}" alt="">`:`<div class="placeholder-art">AOV</div>`}</a><div><b>${safe(nm(x))}</b><small>${safe(sub)}</small></div></article>`}).join("")||'<div class="empty">Không tìm thấy dữ liệu.</div>';
 }
 function reset(){S.out={};S.results=[];drawWheel();$("#matchResults").innerHTML='<div class="empty">Đã xóa kết quả hiện tại.</div>';toast("Đã xóa kết quả.")}
 function init(){

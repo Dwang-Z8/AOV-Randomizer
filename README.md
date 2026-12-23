@@ -1,55 +1,62 @@
-# AOV Randomizer
+# AOV Randomizer – Full Database starter (2026-12-23)
 
-Website fan-made chạy hoàn toàn ở phía trình duyệt, phù hợp triển khai miễn phí bằng GitHub Pages.
+Fan-made static website for friendly Arena of Valor matches. Deploy with GitHub Pages.
 
-## Có gì trong bản 1.0
-- 3 người chơi có thể đổi tên.
-- Vòng quay Lane → Class → lọc Hero → Build → Item → Spell → Arcana → Enchantment → Challenge → Mode.
-- Smart Random lọc tướng theo class và lane (dựa trên metadata trong `data/heroes.json`).
-- Lịch sử trận và tên người chơi lưu trong LocalStorage của trình duyệt.
-- Thư viện tìm kiếm tướng / trang bị / ngọc / phép / phù hiệu / chế độ.
-- Responsive cho điện thoại và máy tính.
+## Included in this update
 
-## Chạy thử trên máy
-Mở `index.html` bằng trình duyệt. Nếu trình duyệt chặn `fetch()` khi mở file trực tiếp, chạy local server:
-```bash
-python -m http.server 8000
-```
-Sau đó mở `http://localhost:8000`.
+- 129 hero base-form entries seeded from the current Garena Vietnam hero catalogue (no skins).
+- 112 equipment and component entries extracted from the official Garena Vietnam equipment catalogue.
+- 88 Arcana entries, 9 support spells, 31 enchantment entries, and 5 game modes from the current official gameplay catalogues.
+- 4 generic seasonal challenge modifiers and an official update/news feed.
+- 11 wheels, including a seasonal wheel.
+- GitHub Actions workflow to refresh official catalogues and attempt to resolve official image URLs weekly, plus manual dispatch.
+- Player defaults: Quang, Đạt, Kiệt.
 
-## Đưa lên GitHub Pages
-1. Đăng nhập GitHub và tạo repository mới, ví dụ `aov-randomizer`.
-2. Giải nén ZIP này.
-3. Upload toàn bộ nội dung bên trong thư mục `aov-randomizer` lên repository (các file `index.html`, `app.js`, `styles.css`, thư mục `data/`, `.github/` phải ở thư mục gốc).
-4. Vào **Settings → Pages**.
-5. Ở **Build and deployment**, chọn **Deploy from a branch**.
-6. Chọn branch `main`, folder `/ (root)`, bấm **Save**.
-7. Chờ GitHub Actions/Pages deploy xong. Website sẽ có địa chỉ dạng `https://TEN-GITHUB.github.io/aov-randomizer/`.
+## Important accuracy notes
 
-## Cập nhật dữ liệu game
-Các file JSON trong `data/` là nguồn dữ liệu của website:
-- `heroes.json`: `id`, `name`, `classes` (mảng), `lanes` (mảng), `image` (URL ảnh).
-- `items.json`: `name`, `category`, `image`.
-- `runes.json`, `spells.json`, `enchantments.json`, `modes.json`: mỗi mục tối thiểu có `name`, có thể có `image`.
+This is a dated data snapshot, not a guaranteed live game API. The official Garena Vietnam pages are the primary sources. Direct image URLs are intentionally not fabricated: the updater attempts to read image URLs from the official pages and only writes images it can actually discover. If a card has no image yet, it displays an AOV placeholder and links to the relevant official catalogue.
 
-Ví dụ một hero:
-```json
-{
-  "id": "example-hero",
-  "name": "Tên tướng",
-  "classes": ["Đấu sĩ", "Đỡ đòn"],
-  "lanes": ["Caesar Lane", "Trợ thủ"],
-  "image": "https://example.com/hero.png"
-}
-```
-**Quan trọng:** Bản ZIP khởi đầu chỉ có dữ liệu mẫu minh họa, không phải danh sách đầy đủ hoặc đã xác minh phiên bản Liên Quân Việt Nam 2026. Hãy bổ sung/đối chiếu danh sách hiện hành trước khi dùng chế độ Smart Random như một nguồn chính xác. Mỗi hero nên có `classes` và `lanes` đúng với cách nhóm bạn chấp nhận chơi.
+Hero class labels are curated starter metadata. Hero lane assignments are left blank unless individually verified; Smart Random uses the selected class and falls back when there is no verified lane mapping. Review lane and class metadata against the in-game client before treating the randomizer as competitive-role authority.
 
-## Lưu ý logic
-- Lane và Class được quay trước.
-- Hero wheel lọc dựa trên `classes` và `lanes` của dữ liệu.
-- Nếu không có tướng phù hợp lane + class, app sẽ báo không có tướng phù hợp (không tự ý bịa kết quả).
-- Dữ liệu, lịch sử và tên người chơi hiện lưu cục bộ trên từng trình duyệt; không tự đồng bộ giữa thiết bị của ba người.
-- Không có API chính thức công khai được tích hợp. Cập nhật dữ liệu tự động qua mạng chưa được bật; nút ↻ tải lại các JSON đã deploy.
+The seasonal wheel contains generic challenge rules and official update headlines; it does not claim that every limited-time event is currently available. Check the live client and official notices.
 
-## Tùy chỉnh
-Sửa `data/*.json` bằng trình soạn thảo văn bản hoặc VS Code. Commit/push thay đổi lên GitHub, GitHub Pages sẽ cập nhật website.
+## Install / update on GitHub
+
+1. Extract this ZIP.
+2. Upload and replace the project files at the root of your `AOV-Randomizer` repository. Keep `data/` and `.github/workflows/` folders.
+3. Commit changes.
+4. Open **Actions** and confirm `Pages` deploy completes.
+5. The `Refresh official AOV data` workflow runs weekly (Monday 04:17 UTC) or manually from Actions → Refresh official AOV data → Run workflow.
+
+## Local test
+
+Run `python -m http.server 8000` in this folder, then open `http://localhost:8000`.
+
+## Data files
+
+- `data/heroes.json` – base heroes, role tags, unverified lane metadata, image URL if available.
+- `data/items.json` – equipment and components.
+- `data/runes.json` – Arcana.
+- `data/spells.json` – support spells.
+- `data/enchantments.json` – enchantments.
+- `data/modes.json` – game modes.
+- `data/seasons.json` – seasonal challenge wheel.
+- `data/updates.json` – official dated update notices.
+- `data/sources.json` – provenance and limitations.
+
+## Official sources
+
+- https://lienquan.garena.vn/
+- https://lienquan.garena.vn/hoc-vien/trang-bi/
+- https://lienquan.garena.vn/hoc-vien/bang-ngoc/
+- https://lienquan.garena.vn/hoc-vien/phu-tro/
+- https://lienquan.garena.vn/hoc-vien/phu-hieu/
+- https://lienquan.garena.vn/hoc-vien/che-do-choi/
+
+Unofficial fan project; not affiliated with Garena or TiMi Studio Group.
+
+
+## AOV Randomizer v1.4 – giao diện tinh gọn
+- Đã bỏ vòng quay và thư viện Ngọc, Phù hiệu, Chế độ đấu.
+- Giữ Tướng, Trang bị, Phép bổ trợ, thử thách thường và thử thách theo mùa.
+- Bảng kết quả chuyển sang 2 cột trên desktop, thẻ lớn hơn, ảnh tướng 76px; trên mobile xếp 1 cột.

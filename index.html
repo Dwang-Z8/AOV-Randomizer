@@ -35,7 +35,7 @@
     <section class="main-col">
       <div class="section-head"><div><div class="eyebrow">SPIN YOUR DESTINY</div><h2>VÒNG QUAY</h2></div><div class="head-actions"><button class="line-btn" id="clearResult">XÓA KẾT QUẢ</button><button class="gold-btn" id="spinAll">QUAY TẤT CẢ ✦</button></div></div>
       <section class="panel wheel-panel">
-        <div class="wheel-label"><b id="wheelTitle">01 · RANDOM LANE</b><span id="wheelStep">1 / 8</span></div>
+        <div class="wheel-label"><b id="wheelTitle">01 · RANDOM LANE</b><span id="wheelStep">1 / 11</span></div>
         <div class="wheel-wrap"><div class="pointer"></div><canvas id="wheel" width="600" height="600"></canvas><div class="wheel-hub"><b>AR</b><small>SPIN</small></div></div>
         <div class="wheel-result"><small>KẾT QUẢ</small><strong id="wheelResult">CHỌN VÒNG QUAY ĐỂ BẮT ĐẦU</strong><span id="wheelHint">Kết quả sẽ xuất hiện tại đây</span></div>
         <div class="wheel-actions"><button class="line-btn" id="prevWheel">← TRƯỚC</button><button class="gold-btn spin-button" id="spinCurrent">QUAY NGAY ✦</button><button class="line-btn" id="nextWheel">TIẾP →</button></div>
@@ -48,13 +48,13 @@
     <aside class="side-col">
       <section class="panel side-panel">
         <div class="section-head compact"><div><div class="eyebrow">GAME DATABASE</div><h2>THƯ VIỆN DỮ LIỆU</h2></div><span class="pill" id="dataPill">LOCAL</span></div>
-        <div class="stats"><div><b id="heroCount">0</b><small>TƯỚNG</small></div><div><b id="itemCount">0</b><small>TRANG BỊ</small></div><div><b id="runeCount">0</b><small>NGỌC</small></div><div><b id="spellCount">0</b><small>PHÉP BỔ TRỢ</small></div></div>
-        <p class="note">Dữ liệu trong thư mục <code>data/</code> là nguồn website sử dụng. Hãy thay bằng danh sách đã kiểm chứng theo máy chủ Việt Nam sau mỗi bản cập nhật.</p>
+        <div class="stats stats-three"><div><b id="heroCount">0</b><small>TƯỚNG</small></div><div><b id="itemCount">0</b><small>TRANG BỊ</small></div><div><b id="spellCount">0</b><small>PHÉP BỔ TRỢ</small></div></div>
+        <p class="note">Dữ liệu trong <code>data/</code> lấy từ danh mục Garena Việt Nam. GitHub Actions kiểm tra nguồn định kỳ; vai trò đã được phân loại sơ bộ; lane cần rà soát thủ công. Ảnh chỉ dùng URL chính thức khi tìm thấy.</p>
         <button class="line-btn full" id="jumpLibrary">XEM THƯ VIỆN ↓</button>
       </section>
       <section class="panel side-panel">
         <div class="section-head compact"><div><div class="eyebrow">RULE SETTINGS</div><h2>TÙY CHỈNH</h2></div></div>
-        <label class="toggle"><span><b>Smart Random</b><small>Lọc tướng theo lane + class</small></span><input id="smartMode" type="checkbox" checked><i></i></label>
+        <label class="toggle"><span><b>Smart Random</b><small>Lọc theo class; lane dùng khi có dữ liệu xác minh</small></span><input id="smartMode" type="checkbox" checked><i></i></label>
         <label class="toggle"><span><b>Không trùng tướng</b><small>Trong cùng một lần random</small></span><input id="noRepeat" type="checkbox" checked><i></i></label>
         <label class="toggle"><span><b>Thử thách dị</b><small>Bật luật khó / vui nhộn</small></span><input id="wild" type="checkbox" checked><i></i></label>
         <label class="toggle"><span><b>Random theo từng người</b><small>Mỗi người một kết quả riêng</small></span><input id="perPlayer" type="checkbox" checked><i></i></label>
@@ -69,7 +69,7 @@
   </div>
 
   <section class="panel library" id="library">
-    <div class="section-head library-head"><div><div class="eyebrow">EXPLORE THE ARENA</div><h2>THƯ VIỆN GAME</h2></div><div class="filters"><input id="search" type="search" placeholder="Tìm kiếm…"><select id="libraryType"><option value="heroes">Tướng</option><option value="items">Trang bị</option><option value="runes">Ngọc</option><option value="spells">Phép bổ trợ</option><option value="enchantments">Phù hiệu</option><option value="modes">Chế độ</option></select></div></div>
+    <div class="section-head library-head"><div><div class="eyebrow">EXPLORE THE ARENA</div><h2>THƯ VIỆN GAME</h2></div><div class="filters"><input id="search" type="search" placeholder="Tìm kiếm…"><select id="libraryType"><option value="heroes">Tướng</option><option value="items">Trang bị</option><option value="spells">Phép bổ trợ</option><option value="seasons">Theo mùa</option><option value="updates">Cập nhật</option></select></div></div>
     <div class="library-grid" id="libraryGrid"></div><div class="library-foot"><span id="libraryCount" class="muted"></span><span class="muted">Fan-made · Không liên kết với Garena / TiMi Studios.</span></div>
   </section>
   <footer><b>AOV RANDOMIZER</b><span>Unofficial fan-made tool for friendly matches.</span><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB PAGES READY ↗</a></footer>
