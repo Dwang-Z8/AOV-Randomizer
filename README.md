@@ -67,3 +67,9 @@ Unofficial fan project; not affiliated with Garena or TiMi Studio Group.
 - Ưu tiên ảnh mặc định, không lấy ảnh trang phục; ảnh hiển thị trong thư viện tướng và kết quả random.
 - Nếu nguồn ảnh ngoài không tải được hoặc không tìm thấy tướng tương ứng, giao diện hiển thị ô AOV dự phòng.
 - Nguồn dữ liệu ảnh: https://github.com/MLuc24/lien-quan-data (dự án cộng đồng, không liên kết với Garena); ảnh được tải từ lienquan.garena.vn.
+
+## v1.4.3 – Lane balance & wider Smart Random (2026-12-24)
+- Batch randomization now avoids assigning the same lane twice while distinct lanes remain available.
+- Batch randomization always keeps lane → class → hero consistent, even if the Smart Random toggle is off.
+- Expanded secondary/flex lane tags for commonly played off-role picks, while keeping unusual picks out of unrelated lanes.
+- Lane flex data is curated and should be reviewed after major balance patches; it is not a live in-game telemetry feed.

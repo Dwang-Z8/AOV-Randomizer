@@ -38,7 +38,7 @@ const WHEELS=[
   {id:"challenge",title:"RANDOM CHALLENGE",items:CHALLENGES},
   {id:"season",title:"RANDOM SEASONAL",items:[]}
 ];
-const S={data:{...SAMPLE},current:0,rotation:0,busy:false,out:{},results:[],history:[]};
+const S={data:{...SAMPLE},current:0,rotation:0,busy:false,out:{},results:[],history:[],usedLanes:new Set(),batchMode:false};
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const list=v=>Array.isArray(v)?v:(v&&typeof v==="object"?Object.values(v).filter(x=>x&&typeof x==="object"):[]);
 const nm=x=>typeof x==="string"?x:(x?.name||x?.title||x?.name_vi||x?.vn_name||"Không rõ");
@@ -96,14 +96,18 @@ async function loadData(show=false){
 }
 function activeItems(){
   const w=WHEELS[S.current];
-  if(w.id==="class" && $("#smartMode")?.checked && S.out.lane){
+  if(w.id==="lane" && S.batchMode){
+    const remaining=w.items.filter(x=>!S.usedLanes.has(x));
+    return remaining.length?remaining:w.items;
+  }
+  if(w.id==="class" && (S.batchMode || $("#smartMode")?.checked) && S.out.lane){
     const available=new Set(S.data.heroes.filter(h=>lanes(h).includes(S.out.lane)).flatMap(classes));
     return w.items.filter(c=>available.has(c));
   }
   if(w.id!=="hero")return w.items;
   let pool=S.data.heroes.slice();
   const cls=S.out.class,lane=S.out.lane;
-  if($("#smartMode")?.checked){
+  if(S.batchMode || $("#smartMode")?.checked){
     if(cls)pool=pool.filter(h=>classes(h).includes(cls));
     if(lane)pool=pool.filter(h=>lanes(h).includes(lane));
   }
@@ -146,7 +150,7 @@ function spin(index){
       if(p<1)requestAnimationFrame(frame);
       else{
         S.rotation=target;const chosen=items[chosenIndex],id=WHEELS[index].id;
-        S.out[id]=chosen;S.busy=false;$("#spinCurrent").disabled=false;drawWheel();resolve(chosen);
+        S.out[id]=chosen;if(id==="lane" && S.batchMode)S.usedLanes.add(chosen);S.busy=false;$("#spinCurrent").disabled=false;drawWheel();resolve(chosen);
       }
     }requestAnimationFrame(frame);
   });
@@ -159,7 +163,7 @@ function chooseFilteredHero(lane,cls,used){
 }
 async function randomizeAll(){
   if(S.busy)return;
-  S.results=[];S.out={};const names=playerNames(),used=new Set(),per=$("#perPlayer").checked;
+  S.results=[];S.out={};S.usedLanes=new Set();S.batchMode=true;const names=playerNames(),used=new Set(),per=$("#perPlayer").checked;
   $("#matchResults").innerHTML='<div class="empty">Đang quay lần lượt các vòng…</div>';
   for(let i=0;i<(per?names.length:1);i++){
     const player=names[i%names.length];
@@ -177,6 +181,7 @@ async function randomizeAll(){
     const picker= $("#pickerMode").value==="assigned"?names[(i+names.length-1)%names.length]+" chọn cho "+player:"Website random";
     S.results.push({player,lane,cls,hero,build,item,spell,challenge,seasonal,picker});
   }
+  S.batchMode=false;
   renderResults();
   if(S.results.length){const hist={date:new Date().toISOString(),results:S.results.map(r=>({...r,hero:nm(r.hero)}))};S.history.unshift(hist);S.history=S.history.slice(0,20);localStorage.setItem("aov-randomizer-history",JSON.stringify(S.history));renderHistory();toast("Đã tạo kết quả cho nhóm!")}
 }
